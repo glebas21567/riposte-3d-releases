@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru"><head>
-<meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; data:; connect-src &#39;none&#39;; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; data:; media-src &#39;self&#39;; connect-src &#39;none&#39;; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RIPOSTE 3D — фехтование для Windows</title>
 <meta name="description" content="Скачайте RIPOSTE 3D для Windows. Выберите шпагу, рапиру или саблю, начните карьеру и вызовите друга на поединок по коду.">
 <meta name="theme-color" content="#070f20">
@@ -104,18 +104,30 @@ header{height:68px}.brand{font-size:22px}.brand svg{width:30px}nav{gap:1.1rem}na
 body{padding:0;min-width:0}header.wrap{margin-bottom:0}nav a{white-space:nowrap}main{width:auto;min-width:0}.hero .intro{position:relative}.hero h1{width:fit-content}#account article input{min-width:0}
 .integrity{display:block;color:var(--muted);max-width:530px;font-size:13px;margin:12px 0}.integrity summary{cursor:pointer;width:fit-content}.integrity code{display:block;overflow-wrap:anywhere;user-select:all;line-height:1.55}.integrity p{margin:6px 0 0}.download:focus-visible{outline-offset:4px} 
 @media(max-width:600px){.hero .intro p{margin-block:14px 20px}.hero img{top:0;max-height:62vw;object-fit:cover;object-position:center 15%}.integrity{margin-inline:0}.actions{align-items:stretch}.minor{align-self:center}footer.wrap{overflow-wrap:anywhere}} 
-</style></head>
+
+ #trailer{display:block;width:min(1140px,94%);margin:clamp(35px,6vw,90px) auto;padding:0}
+ #trailer header{display:grid;grid-template-columns:1fr auto;align-items:end;gap:12px;background:none;border:0;padding:0;margin:0 0 16px}
+ #trailer .kicker{display:flex;align-items:center;gap:8px;color:#8ee4de;font:800 11px/1.3 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+ #trailer .kicker:before{content:"";width:20px;height:3px;background:#ff687f;transform:skewX(-28deg)}
+ #trailer h2{color:#f5f7fa;font:850 clamp(27px,3.8vw,56px)/1.05 system-ui,sans-serif;letter-spacing:-.04em;margin:8px 0 0}
+ #trailer header p{font:650 12px/1.4 system-ui,sans-serif;color:#c7d4df;text-align:right;margin:0}
+ #trailer figure{margin:0;position:relative;background:#08121e;border:1px solid #456077;border-top:3px solid #64d5d4;border-radius:4px;box-shadow:0 16px 70px #05121d66;overflow:hidden}
+ #trailer video{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;display:block;background:#060b11}
+ #trailer figcaption{font-size:13px;line-height:1.55;padding:12px 16px;color:#c8d6df}
+ @media(max-width:600px){#trailer header{grid-template-columns:1fr}#trailer header p{text-align:left}#trailer figcaption{font-size:12px}}
+ </style></head>
 <body>
 <header class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 58 45" aria-hidden="true"><path d="M13 3H56L48 15H5ZM3 20H44L16 43H0L20 27H0Z"/></svg>RIPOSTE <sup>3D</sup></a>
-<nav><a href="#overview">Об игре</a><a href="https://riposte3d.web.app/account.html#register">Регистрация</a><a href="https://riposte3d.web.app/account.html#login">Войти</a></nav></header>
+<nav><a href="#trailer">Трейлер</a><a href="#overview">Об игре</a><a href="https://riposte3d.web.app/account.html#register">Регистрация</a><a href="https://riposte3d.web.app/account.html#login">Войти</a></nav></header>
 <main id="top"><div class="hero"><img src="./hero.webp" alt="" fetchpriority="high">
 <div class="intro wrap"><div class="eyebrow">Спортивное фехтование для ПК</div>
 <h1>RIPOSTE<span>3D</span></h1>
 <p>Сделайте выпад, отбейте клинок и ответьте уколом. Пройдите путь от клубных боёв до мирового финала или вызовите друга на дуэль по коду.</p>
-<div class="actions"><a class="download" href="https://github.com/glebas21567/riposte-3d-releases/releases/download/v1.26.0/RIPOSTE-3D-Setup-v1.26.0.exe" aria-label="Скачать установщик RIPOSTE 3D для Windows x64"><svg viewBox="0 0 24 24" stroke-width="2.2"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>Скачать установщик</a><a href="https://riposte3d.web.app/account.html#register" class="minor">Создать аккаунт</a></div>
+<div class="actions"><a class="download" href="https://github.com/glebas21567/riposte-3d-releases/releases/download/v1.26.0/RIPOSTE-3D-Setup-v1.26.0.exe" aria-label="Скачать установщик RIPOSTE 3D для Windows x64"><svg viewBox="0 0 24 24" stroke-width="2.2"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>Скачать установщик</a><a href="https://riposte3d.web.app/account.html#register" class="minor">Создать аккаунт</a><a href="#trailer" class="minor film-cta127">Смотреть трейлер ↓</a></div>
 <div class="meta">Windows x64　·　EXE　·　294,9 МБ　·　Версия 1.26.0</div><details class="integrity"><summary>Проверить файл</summary><p>EXE без цифровой подписи. Контрольная сумма SHA-256 опубликованного файла:</p><code>86399da33af592f79fc2715bf0d994292a70848256b620e7955bc32e27af7fa6</code></details><p style="font-size:14px;max-width:48ch;color:var(--muted)">Обновление 1.26.0: единое расположение вкладок, исправленная клавиатура и возврат из паузы, новая загрузка с фехтовальщиком, вход только при необходимости и новый значок Windows. Обновитесь прямо в игре: версия 1.25 автоматически скачает пакет и перезапустится без мастера установки. Прогресс сохранится.</p></div></div>
 <div class="band"><div class="wrap"><div><strong>Карьера</strong><span>Новый спортивный хаб, сюжет и экипировка</span></div><div><strong>Игра с другом</strong><span>По сети каждый видит себя слева</span></div><div><strong>5 уровней ИИ</strong><span>От новичка до мастера</span></div></div></div>
-<div class="wrap" id="overview">
+<section class="wrap" id="trailer" aria-labelledby="trailer-title"><header><div><span class="kicker">RIPOSTE FILMS / 01</span><h2 id="trailer-title">На дорожку</h2></div><p>Официальный трейлер · 1:12<br>Кадры из игры для Windows</p></header><figure><video controls playsinline preload="none" poster="./riposte-film-127.webp" aria-label="Трейлер RIPOSTE 3D: На дорожку"><source src="./riposte-film-127.mp4" type="video/mp4">Ваш браузер не воспроизводит видео. <a href="./riposte-film-127.mp4">Открыть MP4</a></video><figcaption>От первых шагов в зале Южного Бутова до решающего укола на Кубке Академии. Три вида оружия, одна дорожка.</figcaption></figure></section>
+ <div class="wrap" id="overview">
 <div><div class="eyebrow">Три вида оружия</div><h2>Выберите<br>свой стиль</h2>
 <div class="weapon"><button aria-pressed="true" data-blade="epee">Шпага</button><button aria-pressed="false" data-blade="foil">Рапира</button><button aria-pressed="false" data-blade="sabre">Сабля</button></div>
 <p id="about" aria-live="polite"></p></div>
