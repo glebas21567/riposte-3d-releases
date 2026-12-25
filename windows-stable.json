@@ -1,1 +1,1 @@
-{"schema":1,"product":"RIPOSTE 3D","platform":"win32-x64","version":"1.22.0","bytes":258938940,"sha256":"34bdbfe5638e24689350fa05f95e6ffafb501bc6be79440a0b86b515bfe00aea"}
+{"schema":1,"product":"RIPOSTE 3D","platform":"win32-x64","version":"1.23.1","bytes":259068585,"sha256":"09216488e2f258a209e0e30f599ec39c3a66f550f3a35422c858ac0fcc9d6204","patch":{"schema":1,"bytes":113227247,"sha256":"5d7f57a80b452dadbdf85b5888a5c734b6e8f7030e3ce4041fdc9aa7871edb04","expanded":125851590,"runtime":"electron-45.8.2"}}
