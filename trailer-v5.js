@@ -1,0 +1,1 @@
+'use strict';(()=>{const v=document.querySelector('#trailer video');if(!v)return;const m=matchMedia('(max-width:600px) and (orientation:portrait)');const poster=()=>{v.poster=m.matches?'./za-odin-shag-v5-phone-poster.jpg':'./za-odin-shag-v5-poster.jpg'};poster();m.addEventListener?.('change',poster)})();
